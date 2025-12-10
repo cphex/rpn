@@ -19,7 +19,7 @@
         let
           tailwindCss = pkgs.tailwindcss_4;
           beam_pkgs = pkgs.beam.packagesWith pkgs.beam.interpreters.erlang_28;
-          elixir = beam_pkgs.elixir_1_18;
+          elixir = beam_pkgs.elixir_1_19;
         in {
           devShells = rec {
             ci = lib.makeOverridable pkgs.mkShell {
