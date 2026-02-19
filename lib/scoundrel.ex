@@ -1,9 +1,7 @@
 defmodule Scoundrel do
   @moduledoc """
-  Scoundrel keeps the contexts that define your domain
-  and business logic.
+  Scoundrel!
 
-  Contexts are also responsible for managing your data, regardless
-  if it comes from the database, an external API or others.
+  - rules :: https://rpdillon.net/scoundrel.html
   """
 end
