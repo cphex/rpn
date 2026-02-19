@@ -39,4 +39,4 @@ npm-debug.log
 *.db
 *.db-*
 
-.elixir_ls/
+.elixir_ls
